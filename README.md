@@ -4,7 +4,11 @@ Android music player by **Devanshu Bhatt & Khushal Babariya**
 
 [Explore the gallery](https://devanshu545.github.io/music-x/)
 
-This repository hosts screenshots and the project website. Public app downloads are paused.
+## [Download Music X for Android · APK](https://github.com/devanshu545/music-x/releases/download/v8.5.1/Music-X-8.5.1-arm64.apk)
+
+Version 8.5.1 · ARM64 · Android 7.0+ · 33.4 MB
+
+[Release notes](https://github.com/devanshu545/music-x/releases/tag/v8.5.1) · [Corresponding source (ZIP)](https://github.com/devanshu545/music-x/releases/download/v8.5.1/Music-X-8.5.1-source.zip) · [Checksums](https://github.com/devanshu545/music-x/releases/download/v8.5.1/SHA256SUMS.txt)
 
 ## Listen your way
 
